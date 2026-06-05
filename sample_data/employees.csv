@@ -1,0 +1,11 @@
+id,name,age,department,salary,status
+1,Alice Johnson,28,Engineering,75000,active
+2,Bob Smith,34,QA,65000,active
+3,Charlie Brown,22,Engineering,55000,active
+4,Diana Prince,29,DevOps,80000,active
+5,Eve Wilson,,QA,60000,inactive
+6,,31,Engineering,70000,active
+7,Grace Lee,27,QA,62000,active
+8,Henry Ford,45,DevOps,95000,active
+9,Iris Chen,33,Engineering,78000,active
+10,Jack Ryan,26,QA,58000,inactive
